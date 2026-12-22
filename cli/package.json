@@ -1,0 +1,17 @@
+{
+  "name": "cartridge",
+  "type": "module",
+  "bin": {
+    "cartridge": "main.ts"
+  },
+  "scripts": {
+    "help": "node main.ts --help"
+  },
+  "dependencies": {
+    "commander": "^15.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.10",
+    "typescript": "^7.0.2"
+  }
+}
