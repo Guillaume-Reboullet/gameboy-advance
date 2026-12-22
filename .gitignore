@@ -1,0 +1,9 @@
+# Ignore macOS system files
+.DS_Store
+
+# Ignore Node.js modules
+/cli/node_modules
+
+# Ignore useless files
+/hands-on-workshop
+/cli/test-gba-files
